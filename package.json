@@ -4,10 +4,10 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "next dev --turbopack",
+    "dev": "node init && next dev --turbopack",
     "generate-sitemap": "node scripts/generate-sitemap.js",
-    "build": "npm run generate-sitemap && next build",
-    "start": "next start",
+    "build": "node init && npm run generate-sitemap && next build",
+    "start": "node init && next start",
     "lint": "next lint"
   },
   "dependencies": {
